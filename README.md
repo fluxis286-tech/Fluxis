@@ -20,7 +20,7 @@
 
 ## What is FLUXIS?
 
-FLUXIS is an original programming language written entirely in Rust — designed, built, and maintained by **Dipanshu** and **Suyogya**, both age 16, using Termux on an Android phone.
+FLUXIS is an original programming language written entirely in Rust — designed, built, and maintained by **Dipanshu**, **Vanshika** and **ishu** all age 16, using Termux on an Android phone.
 
 It introduces **Dotion-Oriented Programming (DOP)** — a paradigm where programs are built from stateful *Dotions* that evolve over time via a tick engine, communicate via messages, and are driven by autonomous Actor brains.
 
